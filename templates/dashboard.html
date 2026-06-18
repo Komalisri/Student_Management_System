@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow border-0">
+        <div class="position-relative">
+
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200"
+                 class="img-fluid rounded"
+                 style="height:350px;width:100%;object-fit:cover;">
+
+            <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+
+                <h1 class="fw-bold">
+                    Welcome to the Dashboard
+                </h1>
+
+                <p class="fs-4">
+                    Manage your students effectively using the tools provided.
+                </p>
+
+                <a href="/view_students" class="btn btn-primary btn-lg">
+                    View Students
+                </a>
+
+                <a href="/add_student" class="btn btn-outline-light btn-lg">
+                    Add Student
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
